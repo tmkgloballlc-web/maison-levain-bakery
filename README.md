@@ -34,4 +34,4 @@ Based on a free template by [HTML Codex](https://htmlcodex.com), licensed under 
 
 ---
 
-Designed & Developed by **TMK Global LLC**
+Customized & Developed by **TMK Global LLC**
