@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Maison Levain">
+  <circle cx="32" cy="32" r="30.5" fill="#17110D" stroke="#C9A063" stroke-width="2"/>
+  <circle cx="32" cy="32" r="25.5" fill="none" stroke="#C9A063" stroke-width=".7" stroke-dasharray="1.2 2.2" opacity=".8"/>
+  <path d="M32 51V18" stroke="#C9A063" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#C9A063">
+    <ellipse cx="32" cy="15.5" rx="2.4" ry="4.6"/>
+    <ellipse cx="28.4" cy="22.5" rx="2.3" ry="4.8" transform="rotate(-34 28.4 22.5)"/>
+    <ellipse cx="35.6" cy="22.5" rx="2.3" ry="4.8" transform="rotate(34 35.6 22.5)"/>
+    <ellipse cx="28.4" cy="30" rx="2.3" ry="4.8" transform="rotate(-34 28.4 30)"/>
+    <ellipse cx="35.6" cy="30" rx="2.3" ry="4.8" transform="rotate(34 35.6 30)"/>
+    <ellipse cx="28.4" cy="37.5" rx="2.3" ry="4.8" transform="rotate(-34 28.4 37.5)"/>
+    <ellipse cx="35.6" cy="37.5" rx="2.3" ry="4.8" transform="rotate(34 35.6 37.5)"/>
+  </g>
+  <path d="M24.5 46.5c2.6 1.6 4.8 2.3 7.5 2.3s4.9-.7 7.5-2.3" fill="none" stroke="#C9A063" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

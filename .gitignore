@@ -1,0 +1,9 @@
+# Personal notes & unused media (kept locally, not part of the site)
+*.docx
+*.mp4
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
